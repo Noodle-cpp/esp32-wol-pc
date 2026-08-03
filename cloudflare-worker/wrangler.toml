@@ -1,0 +1,11 @@
+name = "esp32-wol-webhook"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# Фоновые ретраи WoL до ~2 мин ожидания ack — cron (HTTP waitUntil слишком короткий)
+[triggers]
+crons = ["* * * * *"]
+
+# Секреты удобнее задать скриптом:
+#   copy secrets.env.example secrets.env
+#   ..\tools\set-worker-secrets.ps1
