@@ -23,6 +23,8 @@
 3. **http://esp32-wol.local/** — mDNS (на Windows часто **не** резолвится без [Bonjour](https://support.apple.com/kb/DL999); на Mac/iPhone обычно ок)
 
 ---
+<img width="2252" height="6096" alt="noodle-cpp-esp32-wol-pc-diagram" src="https://github.com/user-attachments/assets/7f912c51-71aa-4316-9829-f1771da16b9d" />
+---
 
 ## 0. HiveMQ из России без VPN?
 
